@@ -1,0 +1,11 @@
+customtkinter
+Pillow
+# pyaudio
+SpeechRecognition
+keyboard
+pyautogui
+openai-whisper
+torch
+numpy
+sounddevice
+scipy
